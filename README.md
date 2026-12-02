@@ -1,10 +1,9 @@
 ###  👋 Engineering Manager with 20+ Years Experience in Web Development
 Thanks for visiting my profile.  Not too many public projects that I have worked on to show here. Mostly internal/private repository work that I am not at liberty to share.   
 
-* 🔭 I'm currently working on building a Live Ops Tool using React/React Hooks
+* 🔭 I'm currently working on building an ecosystem for casual games and social features for gamers
 * ⚡ I DJ and produce House and Electronic music in my spare time
-* 👯 Dad to two lovely little girls
-* 👯 Let's collaborate on Testing Libraries 
+* 👯 Girl Dad
 * 💬 Ask me about my experience in the video gaming industry in Seattle
 
 <!--
